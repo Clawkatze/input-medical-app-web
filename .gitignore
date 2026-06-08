@@ -1,0 +1,45 @@
+# =============================================================================
+# Input Medical - .gitignore (Estructura Administracion)
+# =============================================================================
+
+# ─── Variables de entorno (Protección Global) ────────────────────────────────
+# Esto cubre la raíz, Producto/ y cualquier subcarpeta en apps
+**/.env
+**/.env.local
+**/.env.*.local
+.env
+.env.*
+
+# ─── Dependencias (Protección Global) ────────────────────────────────────────
+# Ignora node_modules en cualquier nivel de profundidad
+**/node_modules/
+
+# ─── Build y Artefactos ──────────────────────────────────────────────────────
+# Ajustado para que funcione aunque las carpetas se hayan movido a Producto/
+**/dist/
+**/.vite/
+**/build/
+
+# ─── Logs y Temporales ───────────────────────────────────────────────────────
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+logs/
+*.tmp
+*.temp
+
+# ─── Docker y OS ─────────────────────────────────────────────────────────────
+.docker/
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ─── Testing ─────────────────────────────────────────────────────────────────
+coverage/
+.nyc_output/
